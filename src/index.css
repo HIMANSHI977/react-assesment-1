@@ -1,0 +1,35 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+.nav{
+  display: flex;
+  background-color: rgb(179, 105, 9);
+  gap: 200px;
+  padding: 15px;
+  color: wheat;
+
+}
+a{
+  padding: 15px;
+  color: white;
+text-decoration: none;
+}
+
+input{
+display: flex;
+padding-right: 50px;
+  padding: 10px;
+margin-right: 10px;
+margin: 20px;
+}
+
+.Form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+
+
+}
